@@ -54,7 +54,7 @@ public class StudentAverage {
         } else if (Average >= Nilc) {
             System.out.println("Grade: C");
         } else {
-            System.out.println("Grade: D");
+            System.out.println("Tidak Lulus");
         }
 
         input.close();
